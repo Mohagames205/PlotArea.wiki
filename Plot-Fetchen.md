@@ -1,5 +1,6 @@
-# Plot class
-Dit is de kern van de Plot plugin en hier heb je zeer veel methods ter beschikking.
+# Plots fetchen
+
+Voordat je kan beginnen met het aanpassen van Plots etc, moet je eerst een Plot kunnen fetchen. Hierin lees je hoe je een Plot kan fetchen met de static methods in de Plot class.
 
 Er zijn verschillende manieren om een instance van de Plot class te krijgen.
 
