@@ -34,7 +34,7 @@ if($plot !== null){
 ## Plot::getPlotById(int $id)
 Met deze method kan je een Plot krijgen aan de hand van het ID van de Plot, wanneer een Plot is gevonden dan returned de method een instance van de Plot class, wanneer er geen Plot is met de gegeven ID dan returned de functie NULL.
 
-```
+```php
 $plot = Plot::getPlotById(int 12)
 if($plot !== null){
    echo $plot->getOwner();
