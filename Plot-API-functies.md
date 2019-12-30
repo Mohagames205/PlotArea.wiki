@@ -3,7 +3,7 @@ Dit is de kern van de Plot plugin en hier heb je zeer veel methods ter beschikki
 
 Er zijn verschillende manieren om een instance van de Plot class te krijgen.
 
-## Plot::get
+## Plot::get(Position $pos, bool $grouped);
 Met deze method kan je een Plot krijgen op de huidige locatie van een block, speler, ... De method returned een instance van de Plot class als er een Plot staat op de gegeven locatie of returned NULL als er geen Plot is.
 
 ```php
@@ -21,5 +21,22 @@ if($plot !== null){
 }
 ```
 
-## Plot::getPlotByName
-Deze method doet exact wat je denkt dat het doet, je geeft de method de naam van het Plot en dan returned die een instance van de Plot class of null als het Plot niet bestaat.
+## Plot::getPlotByName(string $name)
+Deze method doet exact wat je denkt dat het doet, je geeft de method de naam van het Plot en dan returned die een instance van de Plot class of NULL als het Plot niet bestaat.
+
+```php
+$plot = Plot::getPlotByName("Peter");
+if($plot !== null){
+   echo "Het plot met de gegeven naam bestaat!";
+}
+```
+
+## Plot::getPlotById(int $id)
+Met deze method kan je een Plot krijgen aan de hand van het ID van de Plot, wanneer een Plot is gevonden dan returned de method een instance van de Plot class, wanneer er geen Plot is met de gegeven ID dan returned de functie NULL.
+
+```
+$plot = Plot::getPlotById(int 12)
+if($plot !== null){
+   echo $plot->getOwner();
+}
+```
